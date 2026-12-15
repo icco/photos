@@ -35,12 +35,8 @@ export const config = {
   matcher: [
     {
       // Skip uploads so large bodies bypass the proxy body size limit.
-      source:
-        "/((?!api/upload$|_next/static/|_next/image$|_next/image/|favicon\\.ico$).*)",
-      missing: [
-        { type: "header", key: "next-router-prefetch" },
-        { type: "header", key: "purpose", value: "prefetch" },
-      ],
+      source: "/((?!api/upload$|_next/image$|favicon\\.ico$).*)",
+      missing: [{ type: "header", key: "next-router-prefetch" }],
     },
   ],
 };
