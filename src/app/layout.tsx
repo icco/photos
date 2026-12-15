@@ -4,6 +4,7 @@ import { ThemeProvider } from "@icco/react-common/ThemeProvider";
 import { WebVitals } from "@icco/react-common/WebVitals";
 import type { Metadata, Viewport } from "next";
 import { Roboto, Roboto_Mono, Roboto_Slab } from "next/font/google";
+import { headers } from "next/headers";
 
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
@@ -36,11 +37,12 @@ export const viewport: Viewport = {
   width: "device-width",
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  const nonce = (await headers()).get("x-nonce") ?? undefined;
   return (
     <html
       lang="en"
@@ -48,7 +50,7 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <body>
-        <ThemeProvider>
+        <ThemeProvider nonce={nonce}>
           <Header />
           <WebVitals analyticsPath="/analytics/photos" />
           <main className="px-4 mx-auto max-w-xl py-8">{children}</main>
