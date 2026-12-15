@@ -36,7 +36,7 @@ export const config = {
     {
       // Skip API routes so large uploads bypass the proxy body size limit.
       source:
-        "/((?!api/|_next/static/|_next/image$|_next/image/|favicon\\.ico$|icon\\.svg$|healthz$).*)",
+        "/((?!api/|_next/static/|_next/image$|_next/image/|favicon\\.ico$).*)",
       missing: [
         { type: "header", key: "next-router-prefetch" },
         { type: "header", key: "purpose", value: "prefetch" },
