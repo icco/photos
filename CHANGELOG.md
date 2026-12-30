@@ -1,3 +1,9 @@
+## [1.0.1](https://github.com/icco/photos/compare/v1.0.0...v1.0.1) (2026-12-30)
+
+### Miscellaneous Chores
+
+* **deps:** bump the github-actions group with 3 updates ([#552](https://github.com/icco/photos/issues/552)) ([36b4b80](https://github.com/icco/photos/commit/36b4b80d819aab252941b796d9642f934baf27e2))
+
 ## 1.0.0 (2026-12-28)
 
 ### Features
