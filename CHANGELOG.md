@@ -1,3 +1,9 @@
+## [1.0.2](https://github.com/icco/photos/compare/v1.0.1...v1.0.2) (2027-01-02)
+
+### Miscellaneous Chores
+
+* **deps:** bump minimatch from 11.0.23 to 11.0.31 ([#555](https://github.com/icco/photos/issues/555)) ([5f73d3d](https://github.com/icco/photos/commit/5f73d3d9074062243997e23c4a36c18a247cbc66))
+
 ## [1.0.1](https://github.com/icco/photos/compare/v1.0.0...v1.0.1) (2026-12-30)
 
 ### Miscellaneous Chores
